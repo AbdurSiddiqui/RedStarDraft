@@ -1,0 +1,18 @@
+{
+  "teams": 10,
+  "scoring": "PPR",
+  "draft_type": "snake",
+  "passing_td_points": 4,
+  "keepers": false,
+  "roster": {
+    "QB": 1,
+    "RB": 2,
+    "WR": 2,
+    "TE": 1,
+    "FLEX": 1,
+    "DST": 1,
+    "K": 1,
+    "BENCH": 7,
+    "IR": 1
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "draft_slot": 10,
+  "current_pick": 10,
+  "drafted_player_ids": [
+    3,
+    4,
+    1,
+    2,
+    7,
+    5,
+    10,
+    6,
+    16
+  ],
+  "my_roster": [],
+  "history": [
+    {
+      "player_id": 3,
+      "player_name": "Jahmyr Gibbs",
+      "position": "RB",
+      "team": "DET",
+      "mine": false,
+      "pick": 1
+    },
+    {
+      "player_id": 4,
+      "player_name": "Bijan Robinson",
+      "position": "RB",
+      "team": "ATL",
+      "mine": false,
+      "pick": 2
+    },
+    {
+      "player_id": 1,
+      "player_name": "Ja'Marr Chase",
+      "position": "WR",
+      "team": "CIN",
+      "mine": false,
+      "pick": 3
+    },
+    {
+      "player_id": 2,
+      "player_name": "Puka Nacua",
+      "position": "WR",
+      "team": "LAR",
+      "mine": false,
+      "pick": 4
+    },
+    {
+      "player_id": 7,
+      "player_name": "Christian McCaffrey",
+      "position": "RB",
+      "team": "SF",
+      "mine": false,
+      "pick": 5
+    },
+    {
+      "player_id": 5,
+      "player_name": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "team": "SEA",
+      "mine": false,
+      "pick": 6
+    },
+    {
+      "player_id": 10,
+      "player_name": "Jonathan Taylor",
+      "position": "RB",
+      "team": "IND",
+      "mine": false,
+      "pick": 7
+    },
+    {
+      "player_id": 6,
+      "player_name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "team": "DET",
+      "mine": false,
+      "pick": 8
+    },
+    {
+      "player_id": 16,
+      "player_name": "James Cook III",
+      "position": "RB",
+      "team": "BUF",
+      "mine": false,
+      "pick": 9
+    }
+  ]
+}
