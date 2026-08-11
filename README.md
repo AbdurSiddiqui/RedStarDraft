@@ -1,3 +1,18 @@
+## Live Applications
+
+### RedStarDraft — Live Draft Assistant
+Interactive fantasy football draft assistant using RSI, RSE, positional scarcity,
+roster construction and next-pick probability.
+
+Live App:
+https://redstar-draft.bushy-tang-7933.chatgpt.site/
+
+### RedStarDraft — In-Season Intelligence
+Rest-of-season player rankings designed to update RSI using production,
+opportunity, recent form and future outlook.
+
+Live App:
+https://redstar-in-season.bushy-tang-7933.chatgpt.site/
 # RedStarDraft
 
 RedStarDraft is a fantasy football analytics and draft decision-support system built in Python.
